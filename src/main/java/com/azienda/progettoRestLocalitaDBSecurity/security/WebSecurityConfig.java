@@ -52,3 +52,4 @@ public class WebSecurityConfig {
 		return http.build();
 	}
 }
+// Versione 2: Modifica per Test Git
