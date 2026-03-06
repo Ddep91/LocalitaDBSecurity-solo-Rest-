@@ -114,4 +114,4 @@ public class LocalitaController {
 		return new ResponseEntity<>(HttpStatus.NO_CONTENT);
 	}
 }
-//Modifica effettuata su MASTER - Vince il Master!
+//Versione finale risolta dopo il conflitto
